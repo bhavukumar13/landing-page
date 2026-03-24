@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EA Electronics — Power the Future</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Syne:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-ea">EA</span>
+      <span class="logo-text">Electronics</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#products" class="btn-nav">Shop Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#products" class="mobile-link">Products</a></li>
+      <li><a href="#features" class="mobile-link">Features</a></li>
+      <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> New 2026 Collection Live
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">Power</span>
+        <span class="title-line accent-line">The Future</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Premium electronics engineered for those who demand more.<br/>
+        Precision. Performance. Purpose.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#products" class="btn-primary">Explore Collection</a>
+        <a href="#features" class="btn-ghost">Why EA? &rarr;</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-target="250">0</span><span>K+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span>%</span>
+          <span class="stat-label">Satisfaction Rate</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span><span>+</span>
+          <span class="stat-label">Years of Innovation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-device">
+        <div class="device-glow"></div>
+        <div class="device-ring ring-1"></div>
+        <div class="device-ring ring-2"></div>
+        <div class="device-ring ring-3"></div>
+        <div class="device-core">
+          <svg viewBox="0 0 200 200" class="device-svg" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#00f5ff;stop-opacity:1"/>
+                <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:1"/>
+              </linearGradient>
+            </defs>
+            <polygon points="100,20 170,60 170,140 100,180 30,140 30,60" fill="none" stroke="url(#coreGrad)" stroke-width="2"/>
+            <polygon points="100,40 150,65 150,135 100,160 50,135 50,65" fill="none" stroke="url(#coreGrad)" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="100" cy="100" r="28" fill="url(#coreGrad)" opacity="0.12"/>
+            <text x="100" y="107" text-anchor="middle" font-family="Orbitron" font-size="22" font-weight="800" fill="url(#coreGrad)">EA</text>
+            <circle cx="100" cy="20" r="5" fill="#00f5ff"/>
+            <circle cx="170" cy="60" r="5" fill="#00f5ff"/>
+            <circle cx="170" cy="140" r="5" fill="#ff6b35"/>
+            <circle cx="100" cy="180" r="5" fill="#ff6b35"/>
+            <circle cx="30" cy="140" r="5" fill="#ff6b35"/>
+            <circle cx="30" cy="60" r="5" fill="#00f5ff"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>4K OLED Displays</span><span class="sep">&#10022;</span>
+      <span>Next-Gen Audio</span><span class="sep">&#10022;</span>
+      <span>Smart Home Systems</span><span class="sep">&#10022;</span>
+      <span>Gaming Peripherals</span><span class="sep">&#10022;</span>
+      <span>Wearable Tech</span><span class="sep">&#10022;</span>
+      <span>AI-Powered Devices</span><span class="sep">&#10022;</span>
+      <span>4K OLED Displays</span><span class="sep">&#10022;</span>
+      <span>Next-Gen Audio</span><span class="sep">&#10022;</span>
+      <span>Smart Home Systems</span><span class="sep">&#10022;</span>
+      <span>Gaming Peripherals</span><span class="sep">&#10022;</span>
+      <span>Wearable Tech</span><span class="sep">&#10022;</span>
+      <span>AI-Powered Devices</span><span class="sep">&#10022;</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="section-header reveal">
+      <span class="section-tag">Our Collection</span>
+      <h2 class="section-title">Crafted for <em>Excellence</em></h2>
+      <p class="section-sub">Handpicked products that redefine what electronics can do.</p>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card reveal" data-delay="0">
+        <div class="card-accent"></div>
+        <div class="card-tag">Flagship</div>
+        <div class="card-icon">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="15" width="60" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+            <rect x="20" y="22" width="40" height="26" rx="2" fill="currentColor" opacity="0.15"/>
+            <line x1="30" y1="55" x2="50" y2="55" stroke="currentColor" stroke-width="2"/>
+            <circle cx="40" cy="62" r="3" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>ProVision 4K Monitor</h3>
+        <p>32" OLED display with 1ms response time, 144Hz refresh rate, and factory-calibrated colors for professionals.</p>
+        <div class="card-footer">
+          <span class="price">$1,299</span>
+          <a href="#" class="btn-card">View Details &rarr;</a>
+        </div>
+      </div>
+
+      <div class="product-card reveal featured-card" data-delay="100">
+        <div class="card-accent"></div>
+        <div class="card-tag">Best Seller</div>
+        <div class="featured-badge">&#9733; Popular</div>
+        <div class="card-icon">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <rect x="25" y="8" width="30" height="55" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+            <rect x="30" y="14" width="20" height="35" rx="1" fill="currentColor" opacity="0.15"/>
+            <circle cx="40" cy="56" r="3" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>Apex X1 Smartphone</h3>
+        <p>Titanium frame, 200MP camera array, 5000mAh silicon-carbon battery, and EA's custom neural processor.</p>
+        <div class="card-footer">
+          <span class="price">$999</span>
+          <a href="#" class="btn-card">View Details &rarr;</a>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-delay="200">
+        <div class="card-accent"></div>
+        <div class="card-tag">New</div>
+        <div class="card-icon">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="40" cy="32" rx="22" ry="16" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M18 32 Q18 55 40 58 Q62 55 62 32" fill="none" stroke="currentColor" stroke-width="2"/>
+            <line x1="40" y1="58" x2="40" y2="70" stroke="currentColor" stroke-width="2"/>
+            <line x1="28" y1="70" x2="52" y2="70" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>SoundSphere Headphones</h3>
+        <p>Adaptive ANC, spatial audio with 40-hour playtime, and ergonomic fit for marathon listening sessions.</p>
+        <div class="card-footer">
+          <span class="price">$449</span>
+          <a href="#" class="btn-card">View Details &rarr;</a>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-delay="0">
+        <div class="card-accent"></div>
+        <div class="card-tag">Smart Home</div>
+        <div class="card-icon">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40 12 L68 32 L68 68 L12 68 L12 32 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+            <rect x="30" y="48" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+            <rect x="35" y="30" width="10" height="10" rx="1" fill="currentColor" opacity="0.3"/>
+          </svg>
+        </div>
+        <h3>NexHub Smart Controller</h3>
+        <p>Central intelligence for your smart home. Controls 200+ devices, built-in AI routines, and edge-compute chip.</p>
+        <div class="card-footer">
+          <span class="price">$349</span>
+          <a href="#" class="btn-card">View Details &rarr;</a>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-delay="100">
+        <div class="card-accent"></div>
+        <div class="card-tag">Gaming</div>
+        <div class="card-icon">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="28" width="56" height="30" rx="12" fill="none" stroke="currentColor" stroke-width="2"/>
+            <line x1="28" y1="43" x2="36" y2="43" stroke="currentColor" stroke-width="2"/>
+            <line x1="32" y1="39" x2="32" y2="47" stroke="currentColor" stroke-width="2"/>
+            <circle cx="50" cy="39" r="3" fill="currentColor" opacity="0.5"/>
+            <circle cx="56" cy="45" r="3" fill="currentColor" opacity="0.5"/>
+          </svg>
+        </div>
+        <h3>Titan Pro Controller</h3>
+        <p>Hall-effect sticks, tri-mode connectivity, haptic feedback, and a 72-hour battery in an ultra-light 180g body.</p>
+        <div class="card-footer">
+          <span class="price">$179</span>
+          <a href="#" class="btn-card">View Details &rarr;</a>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-delay="200">
+        <div class="card-accent"></div>
+        <div class="card-tag">Wearable</div>
+        <div class="card-icon">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <rect x="28" y="22" width="24" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+            <rect x="34" y="28" width="12" height="16" rx="2" fill="currentColor" opacity="0.15"/>
+            <line x1="28" y1="16" x2="28" y2="22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="52" y1="16" x2="52" y2="22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="28" y1="50" x2="28" y2="56" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="52" y1="50" x2="52" y2="56" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>EA Watch Ultra</h3>
+        <p>Always-on AMOLED, 7-day battery, medical-grade health sensors, GPS, and ultra-durable sapphire crystal.</p>
+        <div class="card-footer">
+          <span class="price">$599</span>
+          <a href="#" class="btn-card">View Details &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="features-bg"></div>
+    <div class="features-inner">
+      <div class="features-left reveal">
+        <span class="section-tag">Why Choose EA</span>
+        <h2 class="section-title">Built Different.<br/><em>Built Better.</em></h2>
+        <p class="section-sub">We don't just make electronics. We engineer experiences that last a decade.</p>
+        <a href="#products" class="btn-primary">Shop the Range</a>
+      </div>
+      <div class="features-right">
+        <div class="feature-item reveal" data-delay="0">
+          <div class="feature-icon">&#9889;</div>
+          <div class="feature-text">
+            <h4>Blazing Performance</h4>
+            <p>Custom silicon, advanced thermal design, and software optimized to squeeze every last drop of performance.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal" data-delay="100">
+          <div class="feature-icon">&#128737;</div>
+          <div class="feature-text">
+            <h4>5-Year Warranty</h4>
+            <p>Industry-leading coverage with next-day replacement, zero questions asked. We stand by every product we ship.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal" data-delay="200">
+          <div class="feature-icon">&#127807;</div>
+          <div class="feature-text">
+            <h4>Sustainable by Design</h4>
+            <p>Recycled materials, carbon-neutral shipping, and modular repairability so your device lasts — not the landfill.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal" data-delay="300">
+          <div class="feature-icon">&#128274;</div>
+          <div class="feature-text">
+            <h4>Privacy First</h4>
+            <p>On-device processing, hardware kill-switches, and zero telemetry by default. Your data stays yours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header reveal">
+      <span class="section-tag">Customer Reviews</span>
+      <h2 class="section-title">What People Are <em>Saying</em></h2>
+    </div>
+
+    <div class="testimonial-track" id="testimonialTrack">
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"The ProVision monitor changed how I work. The colors are insane and the build quality feels premium in ways my old display never did."</p>
+        <div class="reviewer">
+          <div class="avatar" style="background: linear-gradient(135deg, #00f5ff, #0077ff)">RK</div>
+          <div>
+            <strong>Rajan Kapoor</strong>
+            <span>Motion Designer, Mumbai</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"The Apex X1 camera is ridiculous — I shot an entire wedding on it and the clients couldn't believe it wasn't a DSLR. EA has done something special."</p>
+        <div class="reviewer">
+          <div class="avatar" style="background: linear-gradient(135deg, #ff6b35, #ff0080)">SP</div>
+          <div>
+            <strong>Sana Patel</strong>
+            <span>Photographer, Delhi</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"SoundSphere ANC is the best I've tried — period. Trains, airports, open offices. Nothing gets through. 40 hours and no lag. Worth every rupee."</p>
+        <div class="reviewer">
+          <div class="avatar" style="background: linear-gradient(135deg, #a855f7, #ec4899)">AV</div>
+          <div>
+            <strong>Ankit Verma</strong>
+            <span>Software Engineer, Bangalore</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <p>"The NexHub controller is genuinely smart. It learned my daily schedule in a week and auto-runs routines I didn't even know I needed. Highly recommend."</p>
+        <div class="reviewer">
+          <div class="avatar" style="background: linear-gradient(135deg, #10b981, #00f5ff)">MR</div>
+          <div>
+            <strong>Meera Rathi</strong>
+            <span>Architect, Ahmedabad</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="testimonialDots"></div>
+  </section>
+
+  <!-- CTA NEWSLETTER -->
+  <section class="cta-section" id="contact">
+    <div class="cta-inner reveal">
+      <div class="cta-glow"></div>
+      <span class="section-tag">Stay in the Loop</span>
+      <h2>Get Early Access &amp;<br/><em>Exclusive Offers</em></h2>
+      <p>Join 250,000+ subscribers who get deals, launches, and tech deep-dives straight to their inbox.</p>
+      <form class="cta-form" id="ctaForm">
+        <input type="email" placeholder="your@email.com" class="cta-input" id="ctaEmail" required/>
+        <button type="submit" class="btn-primary">Subscribe Free</button>
+      </form>
+      <p class="cta-note">No spam. Unsubscribe anytime. We hate junk mail too.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="logo-ea">EA</span>
+          <span class="logo-text">Electronics</span>
+        </div>
+        <p>Engineering tomorrow's technology, available today. Quality you can feel in every pixel, every circuit, every product.</p>
+        <div class="socials">
+          <a href="#" aria-label="Twitter" class="social-link">&#120143;</a>
+          <a href="#" aria-label="Instagram" class="social-link">&#9678;</a>
+          <a href="#" aria-label="YouTube" class="social-link">&#9654;</a>
+          <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Products</h5>
+          <ul>
+            <li><a href="#">Monitors</a></li>
+            <li><a href="#">Smartphones</a></li>
+            <li><a href="#">Audio</a></li>
+            <li><a href="#">Wearables</a></li>
+            <li><a href="#">Smart Home</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <ul>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Service Centers</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About EA</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Investors</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 EA Electronics Pvt. Ltd. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
